@@ -1,4 +1,4 @@
-## 10  Implementation of 2D/3D game in Unity 
+## 10.  Implementation of 2D/3D game in Unity 
 ### DATE:03-12-2026                                                                           
 ### REGISTER NUMBER : 212225040141
 ## AIM
